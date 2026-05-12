@@ -1,0 +1,6 @@
+pydantic
+httpx
+pytest
+pytest-asyncio
+fastapi
+uvicorn
